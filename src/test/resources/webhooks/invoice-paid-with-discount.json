@@ -1,0 +1,43 @@
+{
+  "amount": 56611586,
+  "due": "2026-02-28T18:29:31.947744+00:00",
+  "taxId": "860.405.503-76",
+  "name": "Stella Gonçalves Neto",
+  "expiration": 8650444,
+  "fine": 3.0629231932476606,
+  "interest": 1.8457755519534231,
+  "descriptions": [
+    {
+      "key": "Waluigi",
+      "value": "R$ 297955,71"
+    },
+    {
+      "key": "Edmund",
+      "value": "R$ 297955,72"
+    }
+  ],
+  "discounts": [
+    {
+      "percentage": 5.0,
+      "due": "2026-02-27T18:29:31.947744+00:00"
+    },
+    {
+      "percentage": 2.5,
+      "due": "2026-02-28T18:29:31.947744+00:00"
+    }
+  ],
+  "rules": [],
+  "splits": [],
+  "tags": [
+    "payment",
+    "invoice",
+    "stark-bank"
+  ],
+  "nominalAmount": 59591143,
+  "fineAmount": 0,
+  "interestAmount": 0,
+  "discountAmount": 2979557,
+  "fee": 0,
+  "status": "paid",
+  "id": "6478673033035776"
+}

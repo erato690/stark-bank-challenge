@@ -1,0 +1,8 @@
+environment         = "prod"
+vpc_id              = "vpc-xxxxx"
+private_subnet_ids  = ["subnet-xxxxx", "subnet-yyyyy"]
+public_subnet_ids   = ["subnet-zzzzz", "subnet-wwwww"]
+app_version         = "1.2.0"
+starkbank_private_key_file = "/path/to/privateKey.pem"
+starkbank_project_id = "your-project-id"
+api_key             = "generate-with-uuidgen"

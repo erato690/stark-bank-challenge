@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: stark-bank-rafael
+  
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+starkbank:
+  project-id: ${STARKBANK_PROJECT_ID}
+  private-key: ${STARKBANK_PRIVATE_KEY_BASE64}
+  environment: ${STARKBANK_ENVIRONMENT:sandbox}
+  transfer:
+    bank-code: "20018183"
+    branch-code: "0001"
+    account-number: "6341320293482496"
+    tax-id: "20.018.183/0001-80"
+    name: "Stark Bank S.A."
+
+api:
+  key: ${API_KEY}
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: always

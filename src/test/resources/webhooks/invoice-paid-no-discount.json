@@ -1,0 +1,30 @@
+{
+  "amount": 74039939,
+  "due": "2026-02-28T18:29:31.945774+00:00",
+  "taxId": "083.088.457-20",
+  "name": "Dr. Natália Mangueira",
+  "expiration": 15447237,
+  "fine": 6.467171701427379,
+  "interest": 1.2173183268862617,
+  "descriptions": [
+    {
+      "key": "Principal Wartz",
+      "value": "R$ 740399,39"
+    }
+  ],
+  "discounts": [],
+  "rules": [],
+  "splits": [],
+  "tags": [
+    "automated",
+    "random",
+    "generated"
+  ],
+  "nominalAmount": 74039939,
+  "fineAmount": 0,
+  "interestAmount": 0,
+  "discountAmount": 0,
+  "fee": 0,
+  "status": "paid",
+  "id": "6746953870213120"
+}

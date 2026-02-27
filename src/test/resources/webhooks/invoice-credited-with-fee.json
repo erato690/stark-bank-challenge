@@ -1,0 +1,28 @@
+{
+  "amount": 100000,
+  "due": "2026-02-28T18:29:31.945774+00:00",
+  "taxId": "123.456.789-00",
+  "name": "Test User",
+  "expiration": 15447237,
+  "fine": 2.0,
+  "interest": 1.0,
+  "descriptions": [
+    {
+      "key": "Product",
+      "value": "R$ 1000,00"
+    }
+  ],
+  "discounts": [],
+  "rules": [],
+  "splits": [],
+  "tags": [
+    "test"
+  ],
+  "nominalAmount": 100000,
+  "fineAmount": 0,
+  "interestAmount": 0,
+  "discountAmount": 0,
+  "fee": 500,
+  "status": "paid",
+  "id": "test_with_fee"
+}
